@@ -104177,6 +104177,57 @@
           "reddit": "https://www.reddit.com/r/FoldingCash"
         }
       }
+    },
+    "905c7a59452f4d2bad9a5d4938dd1c3e08aa77148b34d42ec5d5b7e419216e70": {
+      "2026-12-16T11:00:27.805Z": {
+        "name": "Moria USD",
+        "description": "Moria Protocol MUSD v2",
+        "token": {
+          "category": "905c7a59452f4d2bad9a5d4938dd1c3e08aa77148b34d42ec5d5b7e419216e70",
+          "symbol": "MUSD",
+          "decimals": 6
+        },
+        "uris": {
+          "icon": "ipfs://bafkreig5jh4psosaw5owsbvocams2jxd4rqx44fjyxuayzjf66wiur3pse",
+          "web": "https://moria.money",
+          "twitter": "https://x.com/MoriaMoney/",
+          "telegram": "https://t.me/moriamoney"
+        }
+      }
+    },
+    "a32fbab0c6524dc7bd4195dcd6056c741c0e2ad1f8d7c3a55afa8cf1d70e9cfe": {
+      "2026-12-16T10:48:34.413Z": {
+        "name": "Staked MUSD",
+        "description": "Staked MUSD is backed by MUSD and earns yield from interests paid to the Moria protocol.",
+        "token": {
+          "category": "a32fbab0c6524dc7bd4195dcd6056c741c0e2ad1f8d7c3a55afa8cf1d70e9cfe",
+          "symbol": "SMUSD",
+          "decimals": 6
+        },
+        "uris": {
+          "icon": "ipfs://bafkreih4avquj4mkx6wzgqr5nqi7dsv2xwxnvts5z7g3sw2inscroezs6i",
+          "web": "https://moria.money",
+          "twitter": "https://x.com/MoriaMoney/",
+          "telegram": "https://t.me/moriamoney"
+        }
+      }
+    },
+    "6b2c146d2dd5e28193f909bfa2dce1fa5a25242374913e1704ceabc8577255de": {
+      "2026-12-16T11:13:01.764Z": {
+        "name": "Moria Mithril",
+        "description": "MITHRIL protects the protocol by liquidating bad loans. Liquidation premium goes to MITHRIL holders.",
+        "token": {
+          "category": "6b2c146d2dd5e28193f909bfa2dce1fa5a25242374913e1704ceabc8577255de",
+          "symbol": "MITHRIL",
+          "decimals": 6
+        },
+        "uris": {
+          "icon": "ipfs://bafkreibqygf35mhse6yxtyqq6iwffrqtwvowfyprdzadl2jfnms5qjifvy",
+          "web": "https://moria.money",
+          "twitter": "https://x.com/MoriaMoney/",
+          "telegram": "https://t.me/moriamoney"
+        }
+      }
     }
   },
   "license": "CC0-1.0"
