@@ -104177,6 +104177,23 @@
           "reddit": "https://www.reddit.com/r/FoldingCash"
         }
       }
+    },
+    "654789f03b5155f18b87ca815fb83f4786c9f5cc74e74d0dce8780740773d3ad": {
+      "2026-12-26T18:05:00.000Z": {
+        "name": "UP7",
+        "description": "UP7 is a fungible CashToken associated with the Club 7UP platform on Bitcoin Cash (club7up.site).",
+        "token": {
+          "category": "654789f03b5155f18b87ca815fb83f4786c9f5cc74e74d0dce8780740773d3ad",
+          "symbol": "UP7",
+          "decimals": 8
+        },
+        "uris": {
+          "icon": "ipfs://bafybeifadhk3pj7gg6egnlltvzsjlqt6uwfade4xvgp7ft4h3pt5wdxbbi",
+          "web": "https://club7up.site",
+          "twitter": "https://x.com/club7up",
+          "registry": "https://club7up.site/.well-known/bitcoin-cash-metadata-registry.json"
+        }
+      }
     }
   },
   "license": "CC0-1.0"
